@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Suggester</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Recipe Suggester 🍳</h1>
+      <p>Enter an ingredient to find recipes!</p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="ingredient-input"
+          placeholder="e.g., chicken, eggs, cheese"
+        />
+        <button id="search-btn">Find Recipes</button>
+      </div>
+
+      <div id="recipe-results" class="results-grid"></div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
